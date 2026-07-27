@@ -1,0 +1,2 @@
+# -Patient-Readmission-Risk-Prediction-Power-BI-Dashboard
+This project predicts hospital patient readmission risk using Logistic Regression and visualizes the results in an interactive Power BI dashboard.  The project combines Machine Learning, Python, Excel, SQL concepts, and Power BI to help healthcare professionals identify high-risk patients and analyse the key factors contributing to readmissions.
