@@ -1,32 +1,44 @@
-# Patient Readmission Risk Prediction and Power BI Dashboard
+# Patient Readmission Risk Prediction & Power BI Dashboard
 
-A healthcare analytics and classification portfolio project exploring patient readmission risk.
+**Healthcare data exploration with Python, logistic regression, and Power BI visualizations.**
 
-## Contents
+[Browse the analysis](https://github.com/praneeth3918-droid/-Patient-Readmission-Risk-Prediction-Power-BI-Dashboard)
 
-- `Hospital Patient Readmission Analysis.ipynb` — original analysis and logistic regression workflow
-- `diabetic_data.csv` — patient encounter data used in the analysis
-- `patient_readmission_risk_scores.csv` — exported risk scores
-- `Screenshot 2026-07-27 214110.png` and `Screenshot 2026-07-27 214136.png` — dashboard screenshots
-- `requirements.txt` — Python packages
+## Dashboard preview
 
-## Getting started
+![Patient-readmission dashboard screenshot 1](Screenshot%202026-07-27%20214110.png)
+
+![Patient-readmission dashboard screenshot 2](Screenshot%202026-07-27%20214136.png)
+
+## Project overview
+
+This project explores patient readmission risk using a logistic regression classification workflow, exports modeled risk scores, and presents results through Power BI dashboard screenshots.
+
+| Component | Repository file |
+| --- | --- |
+| Jupyter notebook | `Hospital Patient Readmission Analysis.ipynb` |
+| Input dataset | `diabetic_data.csv` |
+| Exported scores | `patient_readmission_risk_scores.csv` |
+| Visualization previews | Two dashboard screenshots |
+| Python dependencies | `requirements.txt` |
+
+## Reproduce the notebook
 
 ```bash
 python -m pip install -r requirements.txt
 jupyter notebook "Hospital Patient Readmission Analysis.ipynb"
 ```
 
-Inspect the notebook's input paths before running it. Power BI is a separate desktop application; the repository contains **screenshots**, not a downloadable `.pbix` report.
+Review input paths before running the notebook. Power BI is a separate desktop application; **a downloadable `.pbix` file is not included**, only screenshots.
 
-## Scope and limitations
+## Scope and responsible interpretation
 
-- The project uses a **logistic regression classification** approach with a Power BI visualization of model outputs.
-- It **does not contain SQL/MySQL implementation**; the earlier README's mention of “SQL concepts” did not demonstrate database integration and has been removed.
-- No clinical deployment, prospective validation, model fairness assessment, or real-world care recommendations are claimed.
-- Avoid treating model risk scores as clinical diagnoses or treatment instructions.
-- For a reproducible experiment, report the train/test splitting strategy, evaluation metrics, and any risk of data leakage, based on actual notebook results rather than invented model scores.
+- A logistic regression model is used for **classification**; dashboards communicate the resulting scores.
+- No SQL/MySQL integration is present in the repository.
+- There is no claim of clinical deployment, prospective validation, or verified clinical benefit.
+- Predictions are educational outputs, **not** medical diagnoses or treatment recommendations.
+- Model evaluation metrics, leakage checks, and fairness analysis should be verified against actual notebook execution before adding any numerical claims to a resume.
 
-## Skills demonstrated
+## Skills
 
-Python, data analysis, logistic regression, exported predictions, and Power BI dashboard communication. Additional SQL/database workflows or statistical tests should only be claimed after implementation and verification.
+Python · Jupyter Notebook · Logistic Regression · Data Analytics · Power BI
